@@ -1,3 +1,5 @@
+
+
 # Pokemon Scouting App
 
 ## Description
@@ -58,6 +60,8 @@ Or this one if you have `build-essential` installed
 ```bash
 $ make up
 ```
+
+The server will be available at `http://localhost:8000`.
 
 Now, open up your preferred http client and start making pokemon scouting calls!
 
